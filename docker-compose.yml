@@ -5,7 +5,7 @@ services:
       dockerfile: Reznik-WebApp.Server/Dockerfile 
     environment:
       - ConnectionStrings__DefaultConnection=Host=postgres-db;Database=ReznikDb;Username=admin;Password=secretpassword
-      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_ENVIRONMENT=Production
       - ASPNETCORE_URLS=http://+:8080 # Přidáno, aby aplikace věděla, že má poslouchat pro Caddy na 8080
     depends_on:
       - postgres-db
