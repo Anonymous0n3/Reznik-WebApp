@@ -23,7 +23,15 @@ export default function Contact() {
                     </ul>
 
                     <div className="map-placeholder">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1271.2947659733434!2d14.88383182648501!3d50.41148687933349!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470955c2afc76cdd%3A0x5281ca085a44c96!2zTcOham92w6EgMjkzLCAyOTMgMDEgTWxhZMOhIEJvbGVzbGF2IDEtxIxlamV0aWNl!5e0!3m2!1scs!2scz!4v1795783748987!5m2!1scs!2scz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1271.2947659733434!2d14.88383182648501!3d50.41148687933349!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470955c2afc76cdd%3A0x5281ca085a44c96!2zTcOham92w6EgMjkzLCAyOTMgMDEgTWxhZMOhIEJvbGVzbGF2IDEtxIxlamV0aWNl!5e0!3m2!1scs!2scz!4v1795783748987!5m2!1scs!2scz"
+                            width="600"
+                            height="450"
+                            style={{ border: 0 }}
+                            allowFullScreen
+                            loading="lazy"
+                            referrerPolicy="no-referrer-when-downgrade"
+                        ></iframe>
                     </div>
                 </div>
             </div>
